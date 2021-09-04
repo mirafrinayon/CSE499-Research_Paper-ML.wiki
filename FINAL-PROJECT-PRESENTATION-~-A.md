@@ -58,7 +58,7 @@ We divided the workload between our group mates where each of us reviewed a lot 
 
 Fig: Conversion of breathing sound to digital spectrogram.
 
-![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Final%20Project%20Presentation%20-%20A/Conversion%20of%20audio%20file%20to%20MFCC%20-%201.png)
+![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Conversion%20of%20audio%20file%20to%20MFCC%20-%201.png)
 
 ![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Conversion%20of%20audio%20file%20to%20MFCC%20-%202.png)
 
