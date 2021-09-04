@@ -50,7 +50,7 @@ We divided the workload between our group mates where each of us reviewed a lot 
 ***
 
 ## Design of the project
-
+![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Final%20Project%20Presentation%20-%20A/Design%20of%20the%20project.png)
 ***
 
 ## Results analysis
