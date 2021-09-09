@@ -125,7 +125,9 @@ This chapter provides a chronological outline of the different sections of the w
 
 A rudimentary diagram of our work method is shown below:
 
-**Figure:** Fundamental diagram of our work.
+![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Design%20of%20the%20project.png)
+
+##### Figure: Fundamental diagram of our work.
 
 The above diagram portrays the overall steps of our work for a better understanding. We will record respiratory or breathing sounds of individuals through a digital stethoscope or the listed recording equipment. From there the audio files (.wav format) will stored in a computer and the work of our model starts from there. The noise from the audio files will be filtered out and then will be converted to digital spectrogram and MFCC (mel-frequency cepstrum coefficient) after which it will be passed on to our CNN model. Our model will finally put a label as to which category of the respiratory diseases a certain audio file belonged to. In this way we will classify audio files into different respiratory diseases.
 
@@ -145,3 +147,75 @@ This dataset includes:
 ### PREPROCESSING:
 
 Since our dataset is of audio type, it is a complicated process for the computer to understand it. So our main focus on this course (499A) has been to convert the audio file to a visual file that is an image. We were successful in converting the audio files to both digital spectrogram and MFCC (mel-frequency cepstrum coefficien).
+
+### FEATURE EXTRACTION:
+
+So far the features that we extracted from the audio files through our digital spectrogram and MFCC are:
+
+|   Feature Name   | Description |
+|--------------|-------------|
+| Frequency | From the digital spectrogram we were able to see the intensity of sound at different frequencies |
+| Pitch | From the MFCC we were able to figure out the nature of pitch of the audio file. Higher than origin meant high pitch sound and lower meant low pitch. |
+
+### MACHINE LEARNING MODELS:
+
+We will be using the following model:
+
+**CNN:** A convolutional neural network (CNN) is a type of artificial neural network used in image recognition and processing that is specifically designed to process pixel data. CNNs are powerful image processing, artificial intelligence (AI) that use deep learning to perform both generative and descriptive tasks, often using machine vison that includes image and video recognition, along with recommender systems and natural language processing.
+***
+
+## CHAPTER 4: RESULTS
+
+Our main focus on this course was to preprocess the dataset where the primary goal was to convert the audio files to visual images. We converted some of the audio files to digital spectrogram and MFCC where we found the following results:
+
+### Digital Spectrogram:
+
+![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Conversion%20of%20breathing%20sound%20to%20digital%20spectrogram.png)
+
+##### Figure: Conversion of sound to digital spectrogram.
+
+As we can see, the loudness of the sound can be identified through this image. At x-axis there is time and on y-axis there is frequency. At different time we can see the frequency of the sound and can judge its intensity or loudness.
+
+### MFCC:
+
+![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Conversion%20of%20audio%20file%20to%20MFCC%20-%201.png)
+
+##### Figure: Conversion of sound to MFCC.
+
+From the MFCC we can judge the quality of pitch. The higher the y-coordinates are from origin the higher is the pitch and the lower it is from the origin the lower is the pitch.
+***
+
+## CHAPTER 5: CONCLUSION
+
+In this chapter, we are going to discuss how our work can serve as a benchmark in the medical industry and pave path for future significant works.
+
+### 5.1 DISCUSSION
+
+In this course our significant achievement was to convert the audio file to a visual image. We achieved that by converting audio files (.wav format) to a digital spectrogram and MFCC (mel-frequency cepstrum coefficient). We want to preprocess the data further to make it suitable for sending to the CNN model which we will build on the next part of the course. We also plan on broadening the dataset to dive deep into the causes and hope for better findings.
+
+### 5.2 SUMMARY
+
+The climate is deteriorating faster than ever. The air quality that we have today has degraded many times compared to the air quality we had 10 years earlier. As a result the number of deaths and sickness due to respiratory disease have increased manifold. But unfortunately this is an area very under looked upon as there are very few papers and works related to serve this sector. Our work can play a significant role in this sector. There are a lot of areas in the world where there is huge lacking of skilled medical staff. Highly experienced doctors are very expensive and not everyone can afford them. Also many doctors hesitate to serve in remote areas. As a result the people living in those areas are medically underserved. In such circumstances just a recording though a digital stethoscope and run-through via our model can provide immediate diagnostic reports. It can tell what type of respiratory disease that person has. It does not require any skilled medical staff to record audio and to pass it into our model.
+
+### 5.3 FUTURE WORK
+
+In future, we would also like to add more data to test our algorithm to make it more credible for real-world use. In the next course 499B we are focusing on creating a CNN model which will successfully classify our audio files and label what disease that audio file belonged to.
+***
+
+## REFERENCES
+
+##### [1] Zeenat Tariq, Sayed Khushal Shah, Yugyung Lee, “Lung Disease Classification using Deep Convolutional Neural Network” IEEE International Conference on Bioinformatics and Bio-medicine 2019, At: San Diego, California, Nov. 2019. [online]. Available at: https://www.researchgate.net/publication/337935747_Lung_Disease_Classification_using_Deep_Convolutional_Neural_Network.
+
+##### [2] Vesna Cukic, Vladimir Lovre, Dejan Dragisic, and Aida Ustamujic,“Asthma and Chronic Obstructive Pulmonary Disease (COPD) – Differences and Similarities”, v.24(2); 2012. [online]. Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3633485/.
+
+##### [3] Yi Ma, Xinzi Xu, Qing Yu, Yuhang Zhang, Yongfu Li*, Jian Zhao and Guoxing Wang, “LungBRN: A Smart Digital Stethoscope for Detecting Respiratory Disease Using bi-ResNet Deep Learning Algorithm”, BioCAS, Oct. 2019. [online]. Available at: https://www.researchgate.net/publication/337484509_LungBRN_A_Smart_Digital_Stethoscope_for_Detecting_Respiratory_Disease_Using_bi-ResNet_Deep_Learning_Algorithm.
+
+##### [4] B. M. Rocha, D. Filos, L. Mendes, I. Vogiatzis, E. Perantoni, E. Kaimakamis, P. Natsiavas, A. Oliveira, C. Jácome, A. Marques, R. P. Paiva, I. Chouvarda, P. Carvalho, N. Maglaveras, “Α Respiratory Sound Database for the Development of Automated Classification” ICBHI 2017, Nov. 2017. [online]. Available at: https://www.researchgate.net/publication/321135914_A_Respiratory_Sound_Database_for_the_Development_of_Automated_Classification. [Accessed Nov- 2017].
+
+##### [5] Justin Monsi, Justine Saji, Keerthy Vinod, Liya Joy, Jis Joe Mathew, “XRAY AI: Lung Disease Prediction Using Machine Learning”, Volume 8, No.2, March - April 2019. [online]. Available at: http://warse.org/IJISCS/static/pdf/file/ijiscs12822019.pdf.
+
+##### [6] Smriti Mukesh Singh, Dr. Dinesh B. Hanchate, “Improving Disease Prediction by Machine Learning”, Volume: 05 Issue: 06 | June-2018. [online]. Available at: https://www.researchgate.net/publication/325973417_Improving_Disease_Prediction_by_Machine_Learning.
+
+##### [7] Rohan Tan Bhowmik, “A Multi-Modal Respiratory Disease Exacerbation Prediction Technique Based on a Novel Spatio-Temporal Machine Learning Architecture and Local Environmental Sensor Networks” et al. ∙ The Harker School, Apr. 3, 2021. [online]. Available at: https://arxiv.org/pdf/2103.03086.pdf.
+
+***
