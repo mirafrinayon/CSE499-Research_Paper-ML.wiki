@@ -14,16 +14,19 @@
 ***
 
 ## ABSTRACT
-Respiratory diseases are leading causes of death and disability in the world. One of the most important indicators of respiratory disorders and health is respiratory sound. There is a direct relation between the sound emitted by a person and the air movement, lung secretions and aerobic and anaerobic changes within the lung. In this research we have tried to automate the diagnosis of respiratory diseases from respiratory sound. We have used the ICBHI 2017 Respiratory Sound Database where there are 920 recordings acquired from 126 individual resulting in a total of 6898 respiration cycles. In this course we have successfully converted the audio files to digital spectrogram and MFCC (melfrequency cepstrum coefficient) and for the next part of the course we intend to build the Convolutional Neural Network (CNN) model which will label the respiratory diseases. This classification has the potential to detect respiratory abnormalities in early stages of respiratory diseases which can improve the outcome of decision making. It also has the potential to serve the medically underserved population by being used on areas lacking skilled medical staff.
+
+Respiratory diseases are leading causes of death and disability in the world. One of the most important indicators of respiratory disorders and health is respiratory sound. There is a direct relation between the sound emitted by a person and the air movement, lung secretions and aerobic and anaerobic changes within the lung. In this research we have tried to automate the diagnosis of respiratory diseases from respiratory sound. We have used the ICBHI 2017 Respiratory Sound Database where there are 920 recordings acquired from 126 individual resulting in a total of 6898 respiration cycles. In this course we have successfully converted the audio files to digital spectrogram and MFCC (mel-frequency cepstrum coefficient) and for the next part of the course we intend to build the Convolutional Neural Network (CNN) model which will label the respiratory diseases. This classification has the potential to detect respiratory abnormalities in early stages of respiratory diseases which can improve the outcome of decision making. It also has the potential to serve the medically underserved population by being used on areas lacking skilled medical staff.
 
 ***Keywords:** Machine Learning, Convolutional Neural Network (CNN), Respiratory 
 Disease, Respiratory Sound Dataset, Better Accuracy. Better Diagnosis.*
 ***
 
 ## CHAPTER 1: INTRODUCTION
+
 Respiratory diseases, or lung diseases, are pathological conditions affecting the organs and tissues that make gas exchange difficult in air-breathing animals. The symptoms can be depended on the respiratory condition, such as - shortness of breath with activity, persistent cough, wet cough with mucus (COPD, cystic fibrosis, asthma), dry, "nonproductive" cough (pulmonary fibrosis), chest tightness, wheezing, rapid shallow breathing, hoarseness. It causes various diseases like lung cancer, asthma, Tuberculosis, Chronic Obstructive Pulmonary Disease (COPD), etc. Every year, a lot of people die from respiratory diseases. Still in Bangladesh, the lacking of immediate diagnosis of the diseases increasing the mortality rate. Our goal is to detect respiratory anomalies in early stages which can enhance the diagnosis process and play a role in decreasing respiratory fatalities.
 
 ### 1.1 WHO DATA
+
 In Bangladesh, respiratory diseases have been increasing rapidly. According to WHO, every year thousands of people die from various respiratory diseases. The latest WHO data published in 2018 -
 
 * Lung Cancers Deaths in Bangladesh reached 13,265 or 1.71% of total deaths.
@@ -66,6 +69,7 @@ We aim to automate the diagnosis of respiratory diseases in early stages by clas
 ***
 
 ## CHAPTER 2: LITERATURE REVIEW
+
 While working on this research project, we studied various research papers related to our project topic and picked a few papers from there which were based on predicting Respiratory Diseases with better accuracy. We chose these particular papers because their working approach is closely related to our research work. We also deduced some ideas from there for doing our work.
 
 ### 2.1 EXISTING LITERATURE EXPLANATION
@@ -111,3 +115,33 @@ In this paper, the NIH chest X-ray dataset comprised of 112,120X-ray images with
 This is an International Research Journal of Engineering and Technology (IRJET) by “Smriti Mukesh Singh1, Dr. Dinesh B. Hanchate2” from _“1 Student of Computer Engineering, Pune University, VPKBIET, Baramati, India; 2 Professor of Computer Engineering, Pune University, VPKBIET, Baramati, India”_ in June 2018.
 
 As now biomedical information has a huge data collection. From that big data, medical services need to investigate medicinal information, diagnosis different types of diseases and also maintain the administration. All of these become very difficult with the big amount of data with a proper model, especially disease prediction. As the importance of diagnosis is very high, this paper discussed how to improve the disease prediction using machine learning. The goal of this paper is to improve the disease prediction with better accuracy and correct diagnosis using machine learning model.
+***
+
+## CHAPTER 3: METHODOLOGY
+
+This chapter provides a chronological outline of the different sections of the work. We will talk about the theories, techniques and step by step workflow of our work.
+
+### WORKFLOW:
+
+A rudimentary diagram of our work method is shown below:
+
+**Figure:** Fundamental diagram of our work.
+
+The above diagram portrays the overall steps of our work for a better understanding. We will record respiratory or breathing sounds of individuals through a digital stethoscope or the listed recording equipment. From there the audio files (.wav format) will stored in a computer and the work of our model starts from there. The noise from the audio files will be filtered out and then will be converted to digital spectrogram and MFCC (mel-frequency cepstrum coefficient) after which it will be passed on to our CNN model. Our model will finally put a label as to which category of the respiratory diseases a certain audio file belonged to. In this way we will classify audio files into different respiratory diseases.
+
+### DATASET:
+
+We will use the ICBHI 2017 Respiratory Sound Database. This was created by two research teams in Portugal and Greece. It includes 920 annotated recordings of varying length - 10s to 90s. These recordings were taken from 126 patients. There are a total of 5.5 hours of recordings containing 6898 respiratory cycles - 1864 contain crackles, 886 contain wheezes and 506 contain both crackles and wheezes. The data includes both clean respiratory sounds as well as noisy recordings that simulate real life conditions. The patients span all age groups - children, adults and the elderly.
+
+This dataset includes:
+
+* 920 .wav sound files
+* 920 annotation .txt files
+* A text file listing the diagnosis for each patient
+* A text file explaining the file naming format
+* A text file listing 91 names (filename_differences.txt )
+* A text file containing demographic information for each patient
+
+### PREPROCESSING:
+
+Since our dataset is of audio type, it is a complicated process for the computer to understand it. So our main focus on this course (499A) has been to convert the audio file to a visual file that is an image. We were successful in converting the audio files to both digital spectrogram and MFCC (mel-frequency cepstrum coefficien).
