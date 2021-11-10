@@ -1,3 +1,12 @@
+# Topic: Classification of respiratory diseases using machine learning
+### Group Members:
+#### 1. Name: Mir Sadia Afrin - ID: 1712366642
+#### 2. Name: Jushraf Rahman - ID: 1812901042
+#### Course: CSE499A
+#### Section: 12
+#### Summer 2021
+***
+
 ## What was the idea:
 **The idea is to create a model to classify respiratory diseases from breathing sound by using machine learning.**
 ## How much you completed in 499A:
@@ -20,3 +29,4 @@ https://github.com/mirafrinayon/CSE499-Research_Paper-ML.git
 ## Conclusion:
 * We hope our model will be able to serve the medically underserved population.
 * Areas where there is lack of skilled medical staff , a sound classification using our model can provide immediate diagnostic reports.
+***
