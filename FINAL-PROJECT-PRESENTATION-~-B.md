@@ -44,6 +44,7 @@ Fig: Demographic Table
 ![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%203%20-%20Audio%20File%20Annotation.PNG)
 
 Fig: Audio File Annotation
+
 ***
 
 ## Pre-Processing:
@@ -53,9 +54,13 @@ Fig: Audio File Annotation
 Fig: Audio Spectrogram
 
 ![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%205%20-%20MFCC%20(Mel-frequency%20cepstrum).PNG)
+
 Fig: MFCC (Mel-frequency cepstrum)
+
 * #### Removing least frequent diseases for better distribution.
+
 ![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%206%20-%20Removing%20Diseases.PNG)
+
 ***
 
 ## Models Used:
@@ -89,6 +94,7 @@ Fig: MFCC (Mel-frequency cepstrum)
 ***
 
 ## Project Design:
+
 ![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Design%20of%20the%20project.png)
 
 Fig: Overall Workflow
