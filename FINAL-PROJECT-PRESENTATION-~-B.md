@@ -32,17 +32,30 @@
 ***
 
 ## Data Exploration:
+
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%201%20-%20Disease%20Count.PNG)
+
 Fig: Disease Count
+
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%202%20-%20Demographic%20Table.PNG)
+
 Fig: Demographic Table
+
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%203%20-%20Audio%20File%20Annotation.PNG)
+
 Fig: Audio File Annotation
 ***
 
 ## Pre-Processing:
 * #### Feature Extraction and conversion of audio file to spectrogram and MFCC
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%204%20-%20%20Audio%20Spectrogram.PNG)
+
 Fig: Audio Spectrogram
+
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%205%20-%20MFCC%20(Mel-frequency%20cepstrum).PNG)
 Fig: MFCC (Mel-frequency cepstrum)
 * #### Removing least frequent diseases for better distribution.
-
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%206%20-%20Removing%20Diseases.PNG)
 ***
 
 ## Models Used:
@@ -89,7 +102,7 @@ Fig: Overall Workflow
 
 #### Testing Accuracy : 86 . 95 %
 
-![](https://raw.githubusercontent.com/mirsadiaafrin1712366/CSE499-Research_Paper-ML/main/Documentation/499A/img/Conversion%20of%20breathing%20sound%20to%20digital%20spectrogram.png)
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499B/img/Fig%207%20-%20ROC%20Curve.PNG)
 
 Fig: ROC Curve
 
