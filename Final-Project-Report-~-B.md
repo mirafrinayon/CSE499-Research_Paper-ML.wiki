@@ -471,3 +471,92 @@ accuracy above 90%. We would also like to add more data to test our algorithm to
 credible for real-world use.
 
 ***
+
+# REFERENCES
+
+**[1]** Zeenat Tariq, Sayed Khushal Shah, Yugyung Lee, “Lung Disease Classification 
+using Deep Convolutional Neural Network” IEEE International Conference on 
+Bioinformatics and Bio-medicine 2019, At: San Diego, California, Nov. 2019. 
+[online]. Available at: https://www.researchgate.net/publication/337935747_Lung_Disease_Classification_using_Deep_Convolutional_Neural_Network
+
+**[2]** Vesna Cukic, Vladimir Lovre, Dejan Dragisic, and Aida Ustamujic,“Asthma and Chronic 
+Obstructive Pulmonary Disease (COPD) – Differences and Similarities”, v.24(2); 2012. 
+[online]. Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3633485/
+
+**[3]** Yi Ma, Xinzi Xu, Qing Yu, Yuhang Zhang, Yongfu Li*, Jian Zhao and Guoxing 
+Wang, “LungBRN: A Smart Digital Stethoscope for Detecting Respiratory Disease 
+Using bi-ResNet Deep Learning Algorithm”, BioCAS, Oct. 2019. [online]. Available 
+at: https://www.researchgate.net/publication/337484509_LungBRN_A_Smart_Digital_Stethoscope_for_Detecting_Respiratory_Disease_Using_bi-ResNet_Deep_Learning_Algorithm
+
+**[4]** B. M. Rocha, D. Filos, L. Mendes, I. Vogiatzis, E. Perantoni, E. Kaimakamis, P. 
+Natsiavas, A. Oliveira, C. Jácome, A. Marques, R. P. Paiva, I. Chouvarda, P. 
+Carvalho, N. Maglaveras, “Α Respiratory Sound Database for the Development of 
+Automated Classification” ICBHI 2017, Nov. 2017. [online]. Available at: https://www.researchgate.net/publication/321135914_A_Respiratory_Sound_Database_for_the_Development_of_Automated_Classification [Accessed Nov- 2017].
+
+**[5]** Justin Monsi, Justine Saji, Keerthy Vinod, Liya Joy, Jis Joe Mathew, “XRAY AI: 
+Lung Disease Prediction Using Machine Learning”, Volume 8, No.2, March - April 
+2019. [online]. Available at: 
+http://warse.org/IJISCS/static/pdf/file/ijiscs12822019.pdf
+
+**[6]** Smriti Mukesh Singh, Dr. Dinesh B. Hanchate, “Improving Disease Prediction by 
+Machine Learning”, Volume: 05 Issue: 06 | June-2018. [online]. Available at: https://www.researchgate.net/publication/325973417_Improving_Disease_Prediction_by_Machine_Learning
+
+**[7]** Rohan Tan Bhowmik, “A Multi-Modal Respiratory Disease Exacerbation Prediction 
+Technique Based on a Novel Spatio-Temporal Machine Learning Architecture and 
+Local Environmental Sensor Networks” et al. ∙ The Harker School, Apr. 3, 2021. 
+[online]. Available at: https://arxiv.org/pdf/2103.03086.pdf
+
+**[8]** Srivastava A, Jain S, Miranda R, Patil S, Pandya S, Kotecha K. 2021. “Deep learning based 
+respiratory sound analysis for detection of chronic obstructive pulmonary disease”. PeerJ 
+Computer Science 7:e369 https://doi.org/10.7717/peerj-cs.369
+
+**[9]** Demir, F., Sengur, A. & Bajaj, V. “Convolutional neural networks based efficient approach 
+for classification of lung diseases”. Health Inf Sci Syst 8, 4 (2020). 
+https://doi.org/10.1007/s13755-019-0091-3
+
+**[10]** Milecia McGregor, “What Is a Convolutional Neural Network? A Beginner's Tutorial for 
+Machine Learning and Deep Learning”, freeCodeCamp.org, February 4, 2021. Accessed on: 
+Dec. 29, 2021. [Online]. Available at: https://www.freecodecamp.org/news/convolutionalneural-network-tutorial-for-beginners/
+
+**[11]** “Convolutional neural network”. Accessed on: Dec. 29, 2021. Available at: 
+https://en.wikipedia.org/wiki/Convolutional_neural_network
+
+**[12]** Thomas Wood, “Convolutional Neural Network”, Deep AI. Accessed on: Dec. 29, 2021. 
+Available at: https://deepai.org/machine-learning-glossary-and-terms/convolutional-neuralnetwork
+
+**[13]** Tinsy John Perumanoor, “What is VGG16? — Introduction to VGG16”, Medium, Sep 23. 
+Accessed on: Dec. 29, 2021. Available at: https://medium.com/@mygreatlearning/what-isvgg16-introduction-to-vgg16-f2d63849f615
+
+**[14]** Pawan Saxena, “VGG-16 | CNN model”, GeeksforGeeks, Feb. 27, 2020. Accessed on: Dec. 
+29, 2021. Available at: https://www.geeksforgeeks.org/vgg-16-cnn-model/
+
+**[15]** Avinash Thite, “Introduction to VGG16 | What is VGG16?”, GreatLearning Blog, Oct. 1, 
+2021. Accessed on: Dec. 29, 2021. Available at: 
+https://www.mygreatlearning.com/blog/introduction-to-vgg16/
+
+**[16]** Introduction to Resnet or Residual Network, GreatLearning Blog, Sep. 28, 2020. Accessed 
+on: Dec. 29, 2021. Available at: https://www.mygreatlearning.com/blog/resnet/#sh1
+
+**[17]** “MFCC (Mel Frequency Cepstral Coefficients) for Audio format”, OpenGenus IQ, 2021. 
+Accessed on: Dec. 29, 2021. Available at: https://iq.opengenus.org/mfcc-audio/
+
+**[18]** “Understanding Spectrograms”, iZotope, April 3, 2020. Accessed on: Dec. 29, 2021. 
+Available at: https://www.izotope.com/en/learn/understanding-spectrograms.html
+
+**[19]** Arpan Srivastava1, Sonakshi Jain1, Ryan Miranda1, Shruti Patil2, Sharnil Pandya2, Ketan 
+Kotecha2 “Deep learning based respiratory sound analysis for detection of chronic obstructive 
+pulmonary disease”. Accessed on: Dec. 29, 2021. Available at: https://peerj.com/articles/cs369/
+
+**[20]** Gaëtan Chambres; Pierre Hanna; Myriam Desainte-Catherine, “Automatic Detection of 
+Patient with Respiratory Diseases Using Lung Sound Analysis”. Accessed on: Dec. 29, 2021. 
+Available at: https://ieeexplore.ieee.org/document/8516489
+
+**[21]** Truc Nguyen; Franz Pernkopf, “Lung Sound Classification Using Snapshot Ensemble of 
+Convolutional Neural Networks” Accessed on: Dec. 29, 2021. Available at: 
+https://ieeexplore.ieee.org/abstract/document/9176076
+
+**[22]** Fatih Demir, Abdulkadir Sengur & Varun Bajaj “Convolutional neural networks based 
+efficient approach for classification of lung diseases” Sep. 28, 2020. Accessed on: Dec. 29, 
+2021. Available at: https://link.springer.com/article/10.1007/s13755-019-0091-3
+
+***
