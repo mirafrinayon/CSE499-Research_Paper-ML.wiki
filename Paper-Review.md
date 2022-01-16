@@ -10,4 +10,4 @@
 * #### _Deep learning based respiratory sound analysis for detection of COPD_
 * #### _Convolutional neural networks based efficient approach for classification of lung diseases_
 
-## So far Paper 4 had the best accuracy which is 93%.
+## So far the paper **"Deep learning based respiratory sound analysis for detection of COPD"** had the best accuracy which is **93%**.
