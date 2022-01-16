@@ -140,6 +140,8 @@ from breathing recordings by the help of deep learning. We will use sound data s
 the key features and pass it to our deep learning model which will then classify the sound into a class 
 of disease or healthy. We plan on improving the accuracy and efficiency of the existing architecture.
 
+***
+
 # CHAPTER 2: LITERATURE REVIEW
 
 While working on this research project, we studied various research papers related to our 
@@ -198,9 +200,12 @@ basic lung sound to have the immediate diagnosis for respiratory related problem
 
 The idea is to develop an improved bi-ResNet deep learning architecture, LungBRN, which 
 uses STFT and wavelet feature extraction techniques to improve the accuracy.
+
 This technique has achieved a performance of 50.16% accuracy. Compared to all 
 participating teams from ICBHI 2019.
-2.1.4. Α Respiratory Sound Database for the Development of Automated Classification
+
+### 2.1.4. Α Respiratory Sound Database for the Development of Automated Classification
+
 This is a conference paper by “B. M. Rocha1
 , D. Filos2
 , L. Mendes1
@@ -222,15 +227,83 @@ Thessaloniki, Greece; 3 Lab3R - Respiratory Research and Rehabilitation Laborato
 School of Health Sciences, University of Aveiro, Aveiro, Portugal; 4
 Institute for Biomedicine 
 (iBiMED), University de Aveiro, Portugal ” in November 2017.
+
 This paper has focused on the development of the automatic analysis of respiratory diseases 
 by respiratory sound database. As the publicly available large datasets have been used in 
 various new algorithms to evaluate, still there is lacking of better result.
+
 So, in this paper, the idea is to collect respiratory sound data and use it to develop an 
 automated classification of the diseases.
-2.1.5. XRAY AI: Lung Disease Prediction Using Machine Learning
+
+### 2.1.5. XRAY AI: Lung Disease Prediction Using Machine Learning
+
 This is an International Journal of Information Systems and Computer Sciences by “Justin 
 Monsi1
 , Justine Saji2
 , Keerthy Vinod3
 , Liya Joy4
-, Jis Joe Mathew5” from “ 1 Amal Jyothi
+, Jis Joe Mathew5” from “ 1 Amal Jyothi College of Engineering, Kottayam, India; 2 Amal Jyothi College of Engineering, Kottayam, 
+India; 3 Amal Jyothi College of Engineering, Kottayam, India; 4Amal Jyothi College of 
+Engineering, Kottayam, India; 5 Amal Jyothi College of Engineering, Kottayam, India ” in 
+March-April 2019.
+
+In this paper, the NIH chest X-ray dataset comprised of 112,120X-ray images with disease 
+labels from 30,000 unique patients has been presented. The accuracy is expected to achieve 
+more than 90%. The deep convolutional neural network has been used to diagnosis the 
+disease patterns and locations. Also, the automated detection system is being used.
+The goal is to create a system to get better accuracy and do the correct diagnosis without 
+getting a second opinion by reducing misdiagnosis and fatal consequences.
+
+### 2.1.6. Improving Disease Prediction by Machine Learning
+
+This is an International Research Journal of Engineering and Technology (IRJET) by “Smriti 
+Mukesh Singh1
+, Dr. Dinesh B. Hanchate2
+” from “1 Student of Computer Engineering, Pune 
+University, VPKBIET, Baramati, India; 2 Professor of Computer Engineering, Pune 
+University, VPKBIET, Baramati, India” in June 2018.
+
+As now biomedical information has a huge data collection. From that big data, medical 
+services need to investigate medicinal information, diagnosis different types of diseases and 
+also maintain the administration. All of these become very difficult with the big amount of 
+data with a proper model, especially disease prediction. As the importance of diagnosis is 
+very high, this paper discussed how to improve the disease prediction using machine learning.
+The goal of this paper is to improve the disease prediction with better accuracy and correct 
+diagnosis using machine learning model.
+
+### 2.1.7 Deep learning based respiratory sound analysis for detection of chronic obstructive pulmonary disease [8]
+
+This is a study by “Arpan Srivastava1
+, Sonakshi Jain1
+, Ryan Miranda1
+, Shruti Patil2
+, Sharnil Pandya2
+and Ketan Kotecha2
+” from “1 CS&IT Dept, Symbiosis Insitute of Technology, Symbiosis 
+International (Deemed University), Pune, Maharastra, India; published in 11 February, 2021.
+
+As the recent technologies such as machine learning and deep learning are assisting by solving issues 
+of many medical challenges, this paper provides a study to apply CNN based on deep learning 
+methods by giving a detailed and proper analysis from the audio data of COPD. They have used 
+Librosa machine learning library features such as MFCC, Mel-Spectrogram, Chroma, Chroma 
+(Constant-Q) and Chroma CENS. The method of classification accuracy has been enhanced to an 
+ICBHI score of 93%.
+
+### 2.1.8 Convolutional neural networks based efficient approach for classification of lung diseases [9]
+
+This is a study by “Fatih Demir1
+, Abdulkadir Sengur1
+and Varun Bajaj2
+” from “1 Electrical and 
+Electronics Engineering Dept., Technology Faculty, Firat University, Elazig, Turkey; 2 Discipline of 
+ECE, IIITDM, Jabalpur, India”, published in 23 December, 2019.
+
+Lung sound analysis using artificial intelligence has been the best treatment to help medical experts 
+as lung diseases are one of the most common causes of death. This paper has used different types of 
+lung sounds, frequencies, noise and background sounds for the classification of the diseases. The 
+short time Fourier transform (STFT) method was considered as time–frequency transformation and 
+also two deep learning based approaches for lung sound classification. First, they pre-trained CNN 
+model for feature extraction, an SVM classifier for classification of lung sounds. Then, they pretrained CNN model for fine-tuning with spectrogram images and was tested by using ten-fold cross 
+validation. The accuracies for the first and second proposed methods were 65.5% and 63.09%, respectively.
+
+***
