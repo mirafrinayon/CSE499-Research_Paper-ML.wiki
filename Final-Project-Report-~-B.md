@@ -354,3 +354,120 @@ This dataset includes:
 
 So far the features that we extracted from the audio files through our digital spectrogram and MFCC are:
 
+| Feature Name | Description |
+|---|---|
+| Frequency | From the digital spectrogram we were able to see the intensity of sound at different frequencies. |
+| Pitch | From the MFCC we were able to figure out the nature of pitch of the audio file. Higher than origin meant high pitch sound and lower meant low pitch. |
+
+### DEEP LEARNING MODELS:
+
+We will be using the following models:
+
+**CNN:** A convolutional neural network (CNN) is a type of artificial neural network used in image 
+recognition and processing that is specifically designed to process pixel data. CNNs are powerful 
+image processing, artificial intelligence (AI) that use deep learning to perform both generative and 
+descriptive tasks, often using machine vison that includes image and video recognition, along with 
+recommender systems and natural language processing. There are two main parts to a CNN 
+architecture:
+
+* A convolution tool that separates and identifies the various features of the image for analysis in a process called as Feature Extraction.
+* A fully connected layer that utilizes the output from the convolution process and predicts the class of the image based on the features extracted in previous stages.
+
+### VGG16
+
+VGGNet-16 consists of 16 convolutional layers and is very appealing because of its very uniform 
+Architecture. Similar to AlexNet, it has only 3x3 convolutions, but lots of filters. It can be trained on 
+4 GPUs for 2–3 weeks. It is currently the most preferred choice in the community for extracting 
+features from images. The weight configuration of the VGGNet is publicly available and has been 
+used in many other applications and challenges as a baseline feature extractor. However, VGGNet 
+consists of 138 million parameters, which can be a bit challenging to handle. VGG can be achieved 
+through transfer Learning.
+
+### ResNet50
+
+Residual Network, ResNet is a very successful deep convolutional neural network used for image 
+classification. It is more speed/memory efficient than dense network. This model has 48 Convolution 
+layers, 1 MaxPool and 1 Average Pool layer. It has 3.8 x 10^9 Floating points operations. It is a 
+widely used ResNet model and we have explored ResNet50 architecture in depth. ResNet50 is a pretrained deep learning model for image classification of CNN.
+
+***
+
+# CHAPTER 4: RESULTS
+
+Initially we converted the audio files to visual images. We converted some of the audio files to 
+digital spectrogram and MFCC where we found the following results:
+
+### Digital Spectrogram:
+
+##### Figure: Conversion of sound to digital spectrogram.
+
+As we can see, the loudness of the sound can be identified through this image. At x-axis there is 
+time and on y-axis there is frequency. At different time we can see the frequency of the sound and 
+can judge its intensity or loudness.
+
+### MFCC:
+
+##### Figure: Conversion of sound to MFCC.
+
+From the MFCC we can judge the quality of pitch. The higher the y-coordinates are from origin the 
+higher is the pitch and the lower it is from the origin the lower is the pitch.
+
+**CNN:** After full completion of 250 epochs our CNN model achieved a training accuracy of 92.9% 
+and testing accuracy of 86.95%. The ROC curve has been given below:
+
+##### Fig: ROC Curve.
+
+The complete classification report for the CNN model is given below:
+
+##### Fig: Classification Report.
+
+**VGG16:** After completion of 2/100 epochs our VGG16 model achieved a training accuracy of 
+83.71%. We could not run all the epochs due to lack of computational power as each epoch was 
+taking approximately 4 hours of time.
+
+##### Table: Comparison of our performance with other related work using the same dataset.
+
+***
+
+# CHAPTER 5: CONCLUSION
+
+In this chapter, we are going to discuss how our work can serve as a benchmark in the medical 
+industry and pave path for future significant works.
+
+## 5.1 DISCUSSION
+
+In this course first our aim was to convert the audio file to a visual image. We achieved that by 
+converting audio files (.wav format) to a digital spectrogram and MFCC (mel-frequency cepstrum 
+coefficient). Another step of pre-processing was to remove the very rare diseases like asthma and 
+LRTI which occurred only among 2 patients only. We then fed the MFCC images as input to our 
+deep learning models. We successfully ran the CNN model and achieved a testing accuracy of 
+86.95%. Unfortunately we could not completely run our VGG16 and ResNet50 models due to 
+lack of computational power. We used google colab for the project and it took approximately 4 
+hours to run each epoch of our VGG16 model. After running 2 epochs it achieved a training 
+accuracy of 83.71%. We also plan on equipping us with more computational resources to improve 
+and take our accuracy above 90% and us also intent on broadening the dataset to dive deep into 
+the causes and hope for better findings.
+
+## 5.2 SUMMARY
+
+The climate is deteriorating faster than ever. The air quality that we have today has degraded 
+many times compared to the air quality we had 10 years earlier. As a result the number of deaths 
+and sickness due to respiratory disease have increased manifold. But unfortunately this is an area 
+very under looked upon as there are very few papers and works related to serve this sector. Our 
+work can play a significant role in this sector. There are a lot of areas in the world where there is 
+huge lacking of skilled medical staff. Highly experienced doctors are very expensive and not 
+everyone can afford them. Also many doctors hesitate to serve in remote areas. As a result the 
+people living in those areas are medically underserved. In such circumstances just a recording 
+though a digital stethoscope and run-through via our model can provide immediate diagnostic 
+reports. It can tell what type of respiratory disease that person has.
+
+It does not require any skilled medical staff to record audio and to pass it into our model.
+
+## 5.3 FUTURE WORK
+
+In future we would like to gain more computational resources and run more advanced and latest 
+deep learning models like CoAtNet-7, ViT-G/14, etc. and we are confident that we can take our 
+accuracy above 90%. We would also like to add more data to test our algorithm to make it more 
+credible for real-world use.
+
+***
