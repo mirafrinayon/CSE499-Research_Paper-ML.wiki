@@ -307,3 +307,49 @@ model for feature extraction, an SVM classifier for classification of lung sound
 validation. The accuracies for the first and second proposed methods were 65.5% and 63.09%, respectively.
 
 ***
+
+# CHAPTER 3: METHODOLOGY
+
+This chapter provides a chronological outline of the different sections of the work. We will talk about 
+the theories, techniques and step by step workflow of our work.
+
+**WORKFLOW:**
+
+A rudimentary diagram of our work method is shown below:
+
+##### Figure: Fundamental diagram of our work.
+
+The above diagram portrays the overall steps of our work for a better understanding. We will record 
+respiratory or breathing sounds of individuals through a digital stethoscope or the listed recording 
+equipment. From there the audio files (.wav format) will stored in a computer and the work of our 
+model starts from there. The noise from the audio files will be filtered out and then will be converted 
+to digital spectrogram and MFCC (mel-frequency cepstrum coefficient) after which it will be passed 
+on to our CNN model. Our model will finally put a label as to which category of the respiratory 
+diseases a certain audio file belonged to. In this way we will classify audio files into different 
+respiratory diseases.
+
+**DATASET:**
+
+We will use the ICBHI 2017 Respiratory Sound Database. This was created by two research teams 
+in Portugal and Greece. It includes 920 annotated recordings of varying length - 10s to 90s. These 
+recordings were taken from 126 patients. There are a total of 5.5 hours of recordings containing 6898 
+respiratory cycles - 1864 contain crackles, 886 contain wheezes and 506 contain both crackles and 
+wheezes. The data includes both clean respiratory sounds as well as noisy recordings that simulate 
+real life conditions. The patients span all age groups - children, adults and the elderly.
+
+This dataset includes:
+* 920 .wav sound files
+* 920 annotation .txt files
+* A text file listing the diagnosis for each patient
+* A text file explaining the file naming format
+* A text file listing 91 names (filename_differences.txt )
+* A text file containing demographic information for each patient
+
+**PREPROCESSING:**
+
+* Since our dataset is of audio type, it is a complicated process for the computer to understand it. So all the audio files has been converted to a visual files which are images. We were successful in converting the audio files to both digital spectrogram and MFCC (melfrequency cepstrum coefficient) which will then work as input for our CNN models.
+* We removed the very rare diseases. In our dataset there were only one patient each for the ‘asthma’ and ‘LRTI’ disease class out of 920 patients. Since they were outliers we removed these classes in order to have a better distribution of our data.
+
+**FEATURE EXTRACTION:**
+
+So far the features that we extracted from the audio files through our digital spectrogram and MFCC are:
