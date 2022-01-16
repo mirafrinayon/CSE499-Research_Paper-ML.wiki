@@ -317,6 +317,8 @@ the theories, techniques and step by step workflow of our work.
 
 A rudimentary diagram of our work method is shown below:
 
+![](https://raw.githubusercontent.com/mirafrinayon/CSE499-Research_Paper-ML/main/Documentation/499A/img/Design%20of%20the%20project.png)
+
 ##### Figure: Fundamental diagram of our work.
 
 The above diagram portrays the overall steps of our work for a better understanding. We will record 
@@ -399,6 +401,8 @@ digital spectrogram and MFCC where we found the following results:
 
 ### Digital Spectrogram:
 
+![](https://github.com/mirafrinayon/CSE499-Research_Paper-ML/blob/main/Documentation/499A/img/Conversion%20of%20breathing%20sound%20to%20digital%20spectrogram.png?raw=true)
+
 ##### Figure: Conversion of sound to digital spectrogram.
 
 As we can see, the loudness of the sound can be identified through this image. At x-axis there is 
@@ -406,6 +410,8 @@ time and on y-axis there is frequency. At different time we can see the frequenc
 can judge its intensity or loudness.
 
 ### MFCC:
+
+![](https://github.com/mirafrinayon/CSE499-Research_Paper-ML/blob/main/Documentation/499A/img/Conversion%20of%20audio%20file%20to%20MFCC%20-%201.png?raw=true)
 
 ##### Figure: Conversion of sound to MFCC.
 
@@ -415,15 +421,21 @@ higher is the pitch and the lower it is from the origin the lower is the pitch.
 **CNN:** After full completion of 250 epochs our CNN model achieved a training accuracy of 92.9% 
 and testing accuracy of 86.95%. The ROC curve has been given below:
 
+![](https://github.com/mirafrinayon/CSE499-Research_Paper-ML/blob/main/Documentation/499B/img/Fig%207%20-%20ROC%20Curve.PNG?raw=true)
+
 ##### Fig: ROC Curve.
 
 The complete classification report for the CNN model is given below:
+
+![](https://github.com/mirafrinayon/CSE499-Research_Paper-ML/blob/main/Documentation/499B/img/Fig%209%20-%20Classification%20Report.PNG?raw=true)
 
 ##### Fig: Classification Report.
 
 **VGG16:** After completion of 2/100 epochs our VGG16 model achieved a training accuracy of 
 83.71%. We could not run all the epochs due to lack of computational power as each epoch was 
 taking approximately 4 hours of time.
+
+![](https://github.com/mirafrinayon/CSE499-Research_Paper-ML/blob/main/Documentation/499B/img/Fig%2010%20-%20%20Comparison%20of%20performance.PNG?raw=true)
 
 ##### Table: Comparison of our performance with other related work using the same dataset.
 
